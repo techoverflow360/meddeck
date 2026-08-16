@@ -1,0 +1,8 @@
+{
+  "name": "loose-envify",
+  "version": "1.4.0",
+  "main": "index.js",
+  "bin": {
+    "loose-envify": "cli.js"
+  }
+}

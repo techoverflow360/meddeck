@@ -1,0 +1,26 @@
+{
+  "name": "meddeck-backend",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node scripts/run-modern-node.cjs src/server.js",
+    "dev": "node scripts/run-modern-node.cjs --watch src/server.js",
+    "diagnose:atlas": "node scripts/run-modern-node.cjs scripts/diagnose-atlas.js",
+    "repair:atlas-uri": "node scripts/run-modern-node.cjs scripts/repair-atlas-uri.js",
+    "set:atlas-credentials": "node scripts/run-modern-node.cjs scripts/set-atlas-credentials.js",
+    "test": "node scripts/run-modern-node.cjs --test"
+  },
+  "dependencies": {
+    "body-parser": "1.20.5",
+    "compression": "1.8.1",
+    "dotenv": "file:vendor/dotenv",
+    "express": "4.22.1",
+    "mime-db": "file:vendor/mime-db",
+    "mongodb": "7.5.0",
+    "qs": "6.15.1"
+  }
+}

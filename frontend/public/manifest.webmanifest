@@ -1,0 +1,9 @@
+{
+  "name": "MedDeck - 2nd Year MBBS Study Hub",
+  "short_name": "MedDeck",
+  "description": "A focused pharmacology, pathology and microbiology question-bank study companion.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f3ee",
+  "theme_color": "#18231f"
+}
