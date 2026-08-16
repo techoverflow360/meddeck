@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api",
+      "destination": "https://meddeck-five.vercel.app/api"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "https://meddeck-five.vercel.app/api/:path*"
+    }
+  ]
+}
