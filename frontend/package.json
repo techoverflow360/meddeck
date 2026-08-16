@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=20.19.0"
+    "node": "24.x"
   },
   "scripts": {
     "start": "node scripts/run-modern-node.cjs node_modules/vite/bin/vite.js --host 0.0.0.0 --port 4173",
@@ -15,17 +15,11 @@
     "test:catalogue": "node scripts/run-modern-node.cjs scripts/validate-catalogue.mjs"
   },
   "dependencies": {
-    "loose-envify": "file:vendor/loose-envify",
-    "nanoid": "file:vendor/nanoid",
-    "picocolors": "file:vendor/picocolors",
-    "postcss": "file:vendor/postcss",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "react-router-dom": "6.30.3",
-    "source-map-js": "file:vendor/source-map-js"
+    "react-router-dom": "6.30.3"
   },
   "devDependencies": {
-    "rollup": "file:vendor/rollup",
     "vite": "5.4.21"
   }
 }
